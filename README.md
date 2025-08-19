@@ -4,8 +4,21 @@ Transforming information into insights
 ### 💡 **About Me** 
 I'm an enthusiastic, self-driven **Data Analyst** with strong foundation in business analytics, data visualization and data storytelling. I enjoy transforming raw data into actionable insights and building tools that drive better decision-making.
 
-### 🧰 **Tools & Skills**
+### 🛠️ **Tools & Technologies**  
+<p align="left">  
+  <img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019--v1.png"/>  
+  <img src="https://img.icons8.com/color/48/000000/mysql-logo.png"/>  
+  <img src="https://img.icons8.com/color/48/000000/python--v1.png"/>  
+  <img src="https://img.icons8.com/color/48/000000/power-bi.png"/>  
+  <img src="https://img.icons8.com/color/48/000000/tableau-software.png"/>  
+</p>
 
-<p align="left"> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-<a href="https://www.tableau.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tableau/tableau-original.svg" alt="tableau" width="40" height="40"/>
+### **Skills**
+- Data Analysis
+- Data Wrangling
+- Visualization
+- Reporting
+
+### 📫 **Let's Connect**
+- 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
+- ✉️ Email: mannats729@gmail.com
