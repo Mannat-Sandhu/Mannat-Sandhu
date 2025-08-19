@@ -20,5 +20,5 @@ I'm an enthusiastic, self-driven **Data Analyst** with strong foundation in busi
 - Reporting
 
 ### 📫 **Let's Connect**
-- 💼 [LinkedIn](https://linkedin.com/in/yourprofile)
+- 💼 [LinkedIn](https://www.linkedin.com/in/mannat-sandhu-067809183)
 - ✉️ Email: mannats729@gmail.com
