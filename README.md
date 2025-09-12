@@ -22,3 +22,4 @@ I'm an enthusiastic, self-driven **Data Analyst** with strong foundation in busi
 ### 📫 **Let's Connect**
 - 💼 [LinkedIn](https://www.linkedin.com/in/mannat-sandhu-067809183)
 - ✉️ Email: mannats729@gmail.com
+- ![Tableau](https://img.shields.io/badge/tableau-E97627?style=for-the-badge&logo=Tableau&logocolor=white): https://public.tableau.com/app/profile/mannat.sandhu6345/vizzes
